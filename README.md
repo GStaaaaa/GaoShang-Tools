@@ -2,6 +2,8 @@
 
 **9 个节点，一个包。** 把高尚（GaoShang）做的 ComfyUI 插件全部装进同一个 `custom_nodes` 文件夹，不用再装三四个包、也不用担心互相打架。
 
+> 本仓库合并了原 **ComfyUI-Gaoshang-Pose**（姿势编辑器）与 **GS-prompt-extend**（GS 提示词工作台）的全部功能，并新增「高尚-按图定尺寸」。装这一个就够了，旧的不用再装。
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![ComfyUI](https://img.shields.io/badge/ComfyUI-custom--node-blue.svg)](https://github.com/comfyanonymous/ComfyUI)
 [![Nodes](https://img.shields.io/badge/nodes-9-orange.svg)](#节点一览)
